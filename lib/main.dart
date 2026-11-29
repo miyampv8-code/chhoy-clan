@@ -31,6 +31,7 @@ import 'battle_sim.dart'
         winStars;
 import 'defense.dart';
 import 'defense_paint.dart';
+import 'force_landscape.dart';
 import 'game_icons.dart';
 import 'lawn.dart';
 import 'perks.dart';
@@ -1185,7 +1186,8 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
           letterSpacing: 0,
           fontFeatures: [FontFeature.proportionalFigures()],
         ),
-        child: child!,
+        // browser held upright: turn the game so it stays horizontal
+        child: ForceLandscape(child: child!),
       ),
     ),
     home: SplashScreen(next: firstScreen), // loading picture first
